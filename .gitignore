@@ -1,0 +1,15 @@
+﻿# Git ignore file
+# Keil build artifacts
+firmware/stm32/MDK-ARM/Objects/
+firmware/stm32/MDK-ARM/Listings/
+*.uvguix.*
+*.uvoptx
+*.bak
+
+# STM32CubeMX backups
+*.launch
+*.mxproject.backup
+
+# OS/editor files
+.DS_Store
+Thumbs.db
